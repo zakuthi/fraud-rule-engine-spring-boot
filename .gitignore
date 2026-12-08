@@ -11,3 +11,6 @@ bin/
 Thumbs.db
 postgres_data/
 .docker/
+.env
+.env.*
+!.env.example
